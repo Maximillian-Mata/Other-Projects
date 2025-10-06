@@ -1,0 +1,334 @@
+// $app-link-color: #9EEFE5;
+$app-link-color: #80cbc4;
+// $app-link-color-hover: #C0E0DE;
+$app-link-color-hover: #4f9a94;
+$app-header-color: #00acc1;
+// $app-background-color-primary: #3C474B;
+$app-background-color-primary: rgba(65, 65, 65, 0.8);
+// $secondary-menu-background: rgba(40, 40, 40, 1);
+$secondary-menu-background: rgba(40, 40, 40, .9);
+
+$primary-menu-width: 5.5rem;
+$secondary-menu-width: 24rem;
+
+section.main {
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+
+    img, svg {
+        display: block;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+        max-width: none;
+        width: 100vw;
+        height: 100vh;
+    }
+
+    img {
+        object-fit: cover;
+    }
+
+    .overlay {
+        z-index: 1;
+    }
+
+}
+
+aside.primary-menu {
+    overflow-y: auto;
+    z-index: 10;
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color: $app-background-color-primary;
+    height: 100%;
+    max-height: 100vh;
+    width: $primary-menu-width;
+
+    ul.button-group {
+        padding: 1rem .5rem;
+        list-style-type: none;
+        margin: 0;
+
+        li {
+            display: block;
+        }
+    
+        button {
+            background: none;
+            border: none;
+            font-size: 1.25rem;
+            margin: 0 auto 1rem;
+            transition: 0.3s;
+            display: block;
+            padding: 0;
+            color: #fff;
+    
+            &:disabled {
+            }
+
+            &.active i {
+                
+            }
+
+            i {
+                border-radius: 50%;
+                line-height: 2rem;
+                height: 2rem;
+                width: 2.5rem;
+                // background-color: $app-link-color;
+            }
+    
+            &:hover {
+                // background-color: $app-link-color-hover;
+                color: $app-link-color;
+            }
+
+            span {
+                line-height: 1.25;
+                display: block;
+                // text-transform: uppercase;
+                text-align: center;
+                font-size: .75rem;
+                font-weight: 500;
+                margin-top: .5rem;
+            }
+    
+        }
+    
+    }
+
+}
+
+.ytp-iv-video-content,
+div.ytp-pause-overlay.ytp-scroll-min.ytp-scroll-max {
+    display: none !important;
+}
+
+aside.secondary-menu {
+    overflow-y: auto;
+    overflow-x: hidden;
+    z-index: 2;
+    position: absolute;
+    top: 0;
+    right: -#{$secondary-menu-width};
+    width: 100%;
+    max-width: $secondary-menu-width;
+    height: 100%;
+    padding: 1rem;
+    background-color: $secondary-menu-background;
+    backdrop-filter: blur(5px);
+    color: #fff;
+    transition: 0.3s;
+
+    &.active {
+        right: $primary-menu-width;
+    }
+
+    h3 {
+        text-transform: uppercase;
+        font-size: .75rem;
+        font-weight: 900;
+        letter-spacing: 1px;
+        color: $app-header-color;
+    }
+
+    ul {
+        margin-left: 0;
+        padding: 0;
+        list-style-type: none;
+
+        li {
+            margin-bottom: .25rem;
+
+            button {
+                background: none;
+                border: 0;
+                padding: 0;
+                color: $app-link-color;
+                font-size: .875rem;
+                text-align: left;
+                line-height: 1.5;
+                margin-left: 1.5em;
+                text-indent:-1.5em;
+
+                &:hover {
+                    color: $app-link-color-hover;
+                }
+
+            }
+
+        }
+
+    }
+
+    &::-webkit-scrollbar {
+        width: 0.7em;
+        background: #333;
+    }
+
+    &::-webkit-scrollbar-thumb {
+        background: #222;
+        height:30px;
+    }
+    
+    &::-webkit-scrollbar-track-piece {
+        display:none;
+    }
+
+}
+
+.chart {
+
+    .vital-signs {
+
+        span {
+            width: 50%;
+            display: inline-block;
+            padding-right: 1rem;
+        }
+
+    }
+
+}
+
+.questions {
+
+    
+    
+}
+
+.modal-window {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.50);
+    top: 0;
+    right: $primary-menu-width;
+    bottom: 0;
+    left: 0;
+    z-index: 9;
+    opacity: 0;
+    max-width: 100%;
+    max-height: 100%;
+    pointer-events: none;
+    -webkit-transition: all 0.3s;
+    -moz-transition: all 0.3s;
+    transition: all 0.3s;
+
+    &:target {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    > div {
+        width: 100%;
+        max-width: 50rem;
+        max-height: 100%;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        padding: 2em;
+        overflow-y: auto;
+        background: #ffffff;
+
+        &::-webkit-scrollbar {
+            width: 0.7em;
+            background: #eee;
+        }
+    
+        &::-webkit-scrollbar-thumb {
+            background: #ddd;
+            height:30px;
+        }
+        
+        &::-webkit-scrollbar-track-piece {
+            display:none;
+        }
+
+        *:last-child {
+            margin-bottom: 0;
+        }
+
+    }
+
+    header {
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: 150%;
+      margin: 0 0 15px;
+    }
+
+}
+
+.modal-window.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.modal-close {
+    color: #aaa;
+    line-height: 50px;
+    font-size: 80%;
+    position: absolute;
+    right: 0;
+    text-align: center;
+    top: 0;
+    width: 70px;
+    text-decoration: none;
+
+    &:hover {
+      color: black;
+    }
+
+}
+
+.patient-examination {
+
+    color: #fff;
+
+}
+
+.patient-video {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: calc(#{$primary-menu-width} + #{$secondary-menu-width});
+    bottom: 0;
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgba(0,0,0,.3);
+    transition: 0.3s;
+    opacity: 0;
+    transition: 0.3s;
+
+    .container {
+        display: flex;
+        align-items: center;
+        max-width: 840px;
+        width: 100%;
+        margin: auto;
+
+        .text{
+            margin: 0 auto;
+            height: 100%;
+            width: 100%;
+            max-height: 480px;
+            max-width: 40rem;
+            padding: 0 1.5rem;
+            background: #fff;
+        }
+    }
+
+    &.active {
+        display: flex;
+        opacity: 1;
+    }
+
+}

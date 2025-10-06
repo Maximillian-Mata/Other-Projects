@@ -1,0 +1,210 @@
+{
+    "id": 2,
+    "background": {
+        "src": "assets/nurs325/larry-boyce/OldManHospitalRoom_01.jpg",
+        "alt": "72 year old male patient laying in hospital bed"
+    },
+    "chart": {   
+        "patient": {
+            "name": "Larry Boyce",
+            "age": 72,
+            "sex": "Male"
+        },
+        "objectiveData": [
+            {
+                "heading": "Temp",
+                "text": "102.2 F"
+            },
+            {
+                "heading": "Pulse",
+                "text": 84
+            },
+            {
+                "heading": "O2 Sat",
+                "text": "87%"
+            },
+            {
+                "heading": "Blood Pressure",
+                "text": "136/68"
+            },
+            {
+                "heading": "Respiration",
+                "text": 26
+            },
+            {
+                "heading": "Nasal Cannula",
+                "text": 2
+            }
+        ],
+        "qualitative": [
+            {
+                "heading": "Situation",
+                "text": "Larry Boyce is a 72 patient of Dr. Jones. Mr. B came to ED earlier today due to increased difficulty breathing and fatigue that seems worse.  He is coughing up thick yellow sputum and feels feverish."
+            },
+            {
+                "heading": "Background",
+                "text": "hx of CHF and Chronic atrial FIB. He is retired accountant volunteers to teach at community college. His wife passed away 3 years ago from uterine cancer. He has 3 adult children who live out of state. He lives in senior living complex. He does not smoke uses alcohol rarely."
+            },
+            {
+                "heading": "Assessment/Other Data",
+                "text": "Chest X-ray revealed bilateral lower lobe pneumonia.  ED EKG showed atrial fib. Sputum sent to lab."
+            }
+        ]
+    },
+    "interaction": {
+        "oneByOne": true,
+        "index": 0,
+        "items": [
+            {
+                "id": 0,
+                "text": "After you introduce yourself and ask generally how he is feeling, which statement or question would be most appropriate next?",
+                "choices": [
+                    {
+                        "text": "\"Mr. Boyce, I need to take your vital signs again.\"",
+                        "feedback": {
+                            "text": "Mr. Boyce: \"I am having difficulty breathing\""
+                        },
+                        "correct": true
+                    },
+                    {
+                        "text": "\"Mr. Boyce, I see you haven't filled out your menu.  Can I help?\"",
+                        "feedback": {
+                            "text": "Mr. Boyce: \"Oh, I am not hungry.\""
+                        }
+                    },
+                    {
+                        "text": "\"Mr. Boyce, how long have you had atrial fib?\"",
+                        "feedback": {
+                            "text": "Mr. Boyce: \"A year maybe.\""
+                        }
+                    },
+                    {
+                        "text": "\"Mr. Boyce, do you need me to call your family?\"",
+                        "feedback": {
+                            "text": "Mr. Boyce: \"Not yet. I'd like to know what is happening.\""
+                        }
+                    }
+                ]
+            },
+            {
+                "id": 1,
+                "type": "checkbox",
+                "text": "What specific nursing interventions, safety and equipment checks will you do with respiratory concerns? Check all that apply.",
+                "choices": [
+                    {
+                        "text": "Put Patient in High Fowlers",
+                        "correct": true
+                    },
+                    {
+                        "text": "Check O2 cannula for kinks and functioning",
+                        "correct": true
+                    },
+                    {
+                        "text": "Do deep breathing exercises with patient.",
+                        "correct": true
+                    },
+                    {
+                        "text": "Check for pedal edema"
+                    },
+                    {
+                        "text": "Wash face and brush teeth"
+                    },
+                    {
+                        "text": "Reassure patient nothing to worry about"
+                    }
+                ]
+            },
+            {
+                "id": 2,
+                "type": "order",
+                "text": "Mr. Boyce has a fever 102.2 F. Please put in order nursing actions and interventions",
+                "choices": [
+                    {
+                        "text": "Take temperature in 30 minutes",
+                        "order": 3
+                    },
+                    {
+                        "text": "Check PRN orders for Tylenol",
+                        "order": 0
+                    },
+                    {
+                        "text": "Give Tylenol.",
+                        "order": 2
+                    },
+                    {
+                        "text": "Ask Mr. Boyce if any allergies to Tylenol",
+                        "order": 1
+                    }
+                ]
+            },
+            {
+                "id": 3,
+                "text": "Mr. Boyce has expressed fear that he is going to die. What would be an empathetic response?",
+                "choices": [
+                    {
+                        "text": "\"Don't worry. We are going to take good care of you.\"",
+                        "feedback": {
+                            "text": "Mr. Boyce: \"I am 72 and feel awful.\""
+                        }
+                    },
+                    {
+                        "text": "\"It is scary to be feeling so ill, what will help right now?\"",
+                        "feedback": {
+                            "text": "Mr. Boyce: \"I would like to call my friend.\""
+                        },
+                        "correct": true
+                    },
+                    {
+                        "text": "\"You have one of the best doctors.\"",
+                        "feedback": {
+                            "text": "Mr. Boyce: \"Really? He hasn't seen me.\""
+                        }
+                    },
+                    {
+                        "text": "\"I am going to be with you as much as time permits.\"",
+                        "feedback": {
+                            "text": "Mr. Boyce: \"You seem really busy.\""
+                        }
+                    },
+                    {
+                        "text": "\"Well we all die sometime. You are a good person.\"",
+                        "feedback": {
+                            "text": "Mr. Boyce: \"You don't know me.\""
+                        }
+                    }
+                ]
+            },
+            {
+                "id": 4,
+                "text": "Mr. Boyce,  says he does not want to do his breathing exercises he is very tired. Which response is best?",
+                "choices": [
+                    {
+                        "text": "\"The doctor has ordered them so you will get well.\"",
+                        "feedback": {
+                            "text": "Mr. Boyce: \"The doctor can do them.\""
+                        }
+                    },
+                    {
+                        "text": "\"Okay, I will come back in 30 minutes and we will do them then.\"",
+                        "feedback": {
+                            "text": "Mr. Boyce: \"No we won't.\""
+                        }
+                    },
+                    {
+                        "text": "\"I know you are very tired, but Oxygen into the lungs will help you feel better.\"",
+                        "feedback": {
+                            "text": "Mr. Boyce: \"Okay.\""
+                        },
+                        "correct": true
+                    },
+                    {
+                        "text": "\"I am just trying to help you. Please cooperate.\"",
+                        "feedback": {
+                            "text": "Mr. Boyce: \"I feel so awful.\""
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+}

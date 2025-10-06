@@ -1,0 +1,440 @@
+{
+    "id": 0,
+    "background": {
+        "src": "assets/nurs701/pv/PV_RoomRender.jpg",
+        "alt": "26 year old male patient sitting in clinic room",
+        "overlay": {}
+    },
+    "chart": {   
+        "patient": {
+            "name": "PV",
+            "age": 26,
+            "sex": "Male"
+        },
+        "objectiveData": [
+            {
+                "heading": "Weight",
+                "text": "180"
+            },
+            {
+                "heading": "Height",
+                "text": "6'2\""
+            },
+            {
+                "heading": "BMI",
+                "text": 23.1
+            },
+            {
+                "heading": "Temp",
+                "text": "99.1 F"
+            },
+            {
+                "heading": "Pulse",
+                "text": 78
+            },
+            {
+                "heading": "SaO2",
+                "text": "99% RA"
+            },
+            {
+                "heading": "Blood Pressure",
+                "text": "126/78 L"
+            },
+            {
+                "heading": "Respiration",
+                "text": 16
+            }
+        ],
+        "qualitative": [
+            {
+                "heading": "Chief Complaint (CC)",
+                "text": "\"I have a cough.\""
+            },
+            {
+                "heading": "History of Present Illness (HPI)",
+                "text": "PV is a 26-year-old male presenting to the clinical complaining of a cough. States he feels ills and thinks he may have had fever in the last couple of days. He feels run down. Thinks he is worse because his cough is now coming up a color."
+            },
+            {
+                "heading": "Medications",
+                "text": "1. Over the counter cough medication using x 3 days; 2. Ibuprofen 200 mg x 2 days for headache; no other medications"
+            },
+            {
+                "heading": "Allergies",
+                "text": "no allergies to food or medication; has seasonal allergies"
+            },
+            {
+                "heading": "Past Medical History (PMI)",
+                "text": "None, no history of asthma or respiratory disorders"
+            },
+            {
+                "heading": "Family History (FH)",
+                "text": "Father – heart disease, hypertension; mother – pre-diabetes, obesity, hypertension, hyperlipidemia; sister – none; no other siblings"
+            },
+            {
+                "heading": "Social History (SH)",
+                "text": "Denies tobacco use; ETOH (alcohol) 1-2 beers a week with friends; denies drug use – marijuana or illegal"
+            },
+            {
+                "heading": "Last Menstrual Period (LMP)",
+                "text": "N/A"
+            }
+        ]
+    },
+    "history": {
+        "items": [
+            {
+                "header": "Are you short of breath?",
+                "text": "Yes."
+            },
+            {
+                "header": "Can you speak in complete sentences?",
+                "text": "Yes."
+            },
+            {
+                "header": "Have you had a fever?",
+                "text": "Yes, but I didn’t take my temperature."
+            },
+            {
+                "header": "Do you have fatigue?",
+                "text": "Yes."
+            },
+            {
+                "header": "Any chills?",
+                "text": "No."
+            },
+            {
+                "header": "Do you have nausea?",
+                "text": "No."
+            },
+            {
+                "header": "Have you had diarrhea?",
+                "text": "No."
+            },
+            {
+                "header": "How long has your cough been happening?",
+                "text": "2-3 days."
+            },
+            {
+                "header": "Are you coughing up phlegm?",
+                "text": "Yes."
+            },
+            {
+                "header": "What color is the phlegm?",
+                "text": "White initially and now yellow. I feel like I'm wheezing."
+            },
+            {
+                "header": "Are you having chest pain?",
+                "text": "No."
+            },
+            {
+                "header": "Have you been exposed to any chemicals?",
+                "text": "No, but I went camping recently and it was smoky."
+            },
+            {
+                "header": "Have you had any recent travel outside the United States?",
+                "text": "No."
+            },
+            {
+                "header": "Do you have any abdominal pain?",
+                "text": "No."
+            },
+            {
+                "header": "Do you have any sore throat, runny nose, hoarseness, ear pain?",
+                "text": "Mild sore throat from cough, congested ears, runny nose."
+            },
+            {
+                "header": "Do you have headache?",
+                "text": "Yes."
+            },
+            {
+                "header": "Anyone else around you ill?",
+                "text": "No."
+            },
+            {
+                "header": "Are you having a hard time catching your breath?",
+                "text": "No."
+            },
+            {
+                "header": "Have you missed work because of this illness?",
+                "text": "Yes."
+            },
+            {
+                "header": "Have you taken any over the counter medications for your cough?",
+                "text": "Yes, I took some over the counter cough medicine and ibuprofen for the last two days."
+            },
+            {
+                "header": "Any changes in your activities?",
+                "text": "Yes, I did not go to work today."
+            },
+            {
+                "header": "How is your general state of health?",
+                "text": "Generally, I;m very healthy."
+            },
+            {
+                "header": "Do you have any history of medical conditions such as diabetes, high blood pressure, high cholesterol, or cancer?",
+                "text": "None. I don't have a history of asthma or any respiratory problems."
+            },
+            {
+                "header": "Did you have any heart problems or a history of cardiovascular disease?",
+                "text": "No."
+            },
+            {
+                "header": "Did you have any breathing or respiratory problems?",
+                "text": "No."
+            },
+            {
+                "header": "Did you have any stomach or gastric problems in the past?",
+                "text": "No."
+            },
+            {
+                "header": "Did you have any surgeries in the past? Any hospitalizations?",
+                "text": "No, but I did have my wisdom teeth removed when I was 17."
+            },
+            {
+                "header": "Are your immunizations up to date?",
+                "text": "I don't know."
+            },
+            {
+                "header": "Is there any family history of diabetes, high blood pressure, high cholesterol, cardiovascular disease, or cancer?",
+                "text": "Yes. Father – heart disease, hypertension; mother – pre-diabetes, obesity, hypertension, hyperlipidemia; sister-none; no other siblings."
+            },
+            {
+                "header": "Do you currently take any medications including over the counter and herbal supplements?",
+                "text": "Yes. Over the counter cough medication x 3 days; Ibuprofen 200 mg x 2 days for headache."
+            },
+            {
+                "header": "Do you smoke, drink or use illicit drugs?",
+                "text": "I do not smoke or use tobacco products; I drik 1-2 beers a week with friends; I do not use any legal drugs like marijuana or any illegal drugs."
+            },
+            {
+                "header": "Do you have trouble falling asleep at night?",
+                "text": "Yes, I am coughing."
+            },
+            {
+                "header": "Are you sleeping more than usual, such as taking naps throughout the day?",
+                "text": "Yes, I went straight to bed after getting home from work last night."
+            },
+            {
+                "header": "Do you feel like your appetite has increased or decreased?",
+                "text": "No."
+            },
+            {
+                "header": "Who lives with you?",
+                "text": "My girlfriend."
+            },
+            {
+                "header": "How well do you get along with your household members?",
+                "text": "Well."
+            }
+        ]
+    },
+    "reviewOfSystems": {
+        "items": [
+            {
+                "header": "General Appearance",
+                "text": "alert, oriented; states feeling feverish, malaise, chills – mild in nature. Has not taken temperature",
+                "src": "assets/nurs701/pv/GeneralAppearance.png",
+                "alt": "General appearance of patient"
+            },
+            {
+                "header": "Skin/Integument",
+                "text": "pink, warm, dry; no rashes, open wounds",
+                "src": "assets/nurs701/pv/skin.png",
+                "alt": "Skin/integument of patient"
+            },
+            {
+                "header": "HEENT",
+                "text": "sore throat from cough, no other compaints",
+                "src": "assets/nurs701/pv/heent.png",
+                "alt": "Head, eyes, ears, nose, and throat of patient"
+            },
+            {
+                "header": "Neck",
+                "text": "no neck pain, lymph node enlargement",
+                "src": "assets/nurs701/pv/neck.png",
+                "alt": "Neck of patient"
+            },
+            {
+                "header": "Extremities",
+                "text": "no complaints",
+                "src": "assets/nurs701/pv/extremities.png",
+                "alt": "Extremities of patient"
+            },
+            {
+                "header": "Breast",
+                "text": "",
+                "src": "assets/nurs701/pv/breast.png",
+                "alt": "Breast of patient"
+            },
+            {
+                "header": "Psych",
+                "text": "no complaints",
+                "src": "assets/nurs701/pv/psych.png",
+                "alt": "Psych of patient"
+            },
+            {
+                "header": "Cardiovascular",
+                "text": "no chest pain, no palpitations",
+                "src": "assets/nurs701/pv/cardiovascular.png",
+                "alt": "Cardiovascular system of patient"
+            },
+            {
+                "header": "Respiratory",
+                "text": "dry, productive cough with white/yellow sputum, no shortness of breath, denies hemoptysis; feels like he has wheezing after big bouts of cough"
+            },
+            {
+                "header": "Gastrointestinal",
+                "text": "no abdominal pain, no vomiting, diarrhea or changes in bowel",
+                "src": "assets/nurs701/pv/gastrointestinal.png",
+                "alt": "Gastrointestinal system of patient"
+            },
+            {
+                "header": "Genitourinary",
+                "text": "denies urinary symptom",
+                "src": "assets/nurs701/pv/genitourinary.png",
+                "alt": "Genitourinary of patient"
+            },
+            {
+                "header": "Musculoskeletal",
+                "text": "general malaise, back ache",
+                "src": "assets/nurs701/pv/musculoskeletal.png",
+                "alt": "Musculoskeletal of patient"
+            },
+            {
+                "header": "Neurological",
+                "text": "headache",
+                "src": "assets/nurs701/pv/neurological.png",
+                "alt": "Neurology of patient"
+            }
+        ]
+    },
+    "oldcarts": {
+        "items": [
+            {
+                "header": "Onset",
+                "text": "began 2 weeks ago"
+            },
+            {
+                "header": "Location/Radiation",
+                "text": "chest, cough"
+            },
+            {
+                "header": "Duration",
+                "text": "2 weeks."
+            },
+            {
+                "header": "Characteristics",
+                "text": "Dry cough in beginning and not small amount of white mucus. Now reports turning a little yellow, denies any blood."
+            },
+            {
+                "header": "Aggravating factors",
+                "text": "Recently camping and camp fire smoke seemed to irritate his lungs and cough started."
+            },
+            {
+                "header": "Relieving factors",
+                "text": "Took over the counter cough medicine with minimal relief."
+            },
+            {
+                "header": "Timing",
+                "text": "Intermittent; increased with laying down"
+            },
+            {
+                "header": "Severity",
+                "text": "3/10"
+            }
+        ]
+    },
+    "physicalExamination": {
+        "overlay": {
+            "active": false,
+            "src": "",
+            "alt": ""
+        },
+        "items": [
+            {
+                "header": "General Appearance",
+                "text": "Alert to person, place, and time.",
+                "src": "assets/nurs701/pv/GeneralAppearance.png",
+                "alt": "General appearance of patient"
+            },
+            {
+                "header": "Skin/Integument",
+                "text": "No rash, turgor intact.",
+                "src": "assets/nurs701/pv/skin.png",
+                "alt": "Skin/integument of patient"
+            },
+            {
+                "header": "HEENT",
+                "text": "Normocephalic, atraumatic. PERRLA. External ear canals patent; TM pearly gray with good cone of light. Nasal mucosa pink without turbinate edema. Posterior pharynx is slightly pink, not injected",
+                "src": "assets/nurs701/pv/heent.png",
+                "alt": "Head, eyes, ears, nose, and throat of patient"
+            },
+            {
+                "header": "Neck",
+                "text": "not examined",
+                "src": "assets/nurs701/pv/neck.png",
+                "alt": "Neck of patient"
+            },
+            {
+                "header": "Extremities",
+                "text": "not examined",
+                "src": "assets/nurs701/pv/extremities.png",
+                "alt": "Extremities of patient"
+            },
+            {
+                "header": "Breast",
+                "text": "not examined",
+                "src": "assets/nurs701/pv/breast.png",
+                "alt": "Breast of patient"
+            },
+            {
+                "header": "Psych",
+                "text": "alert, appropriate",
+                "src": "assets/nurs701/pv/psych.png",
+                "alt": "Psych of patient"
+            },
+            {
+                "header": "Cardiovascular",
+                "text": "RRR, S1S2 audible without murmurs, rubs, or gallops.",
+                "src": "assets/nurs701/pv/cardiovascular.png",
+                "alt": "Cardiovascular system of patient"
+            },
+            {
+                "header": "Respiratory",
+                "text": "Cough with deep inspiration; wheezes in bases, no rhonchi",
+                "src": "assets/nurs701/pv/respiratory.png",
+                "alt": "Respiratory system of patient"
+            },
+            {
+                "header": "Gastrointestinal",
+                "text": "Abdomen soft, flat, non-tender, no masses or rebound tenderness",
+                "src": "assets/nurs701/pv/gastrointestinal.png",
+                "alt": "Gastrointestinal system of patient"
+            },
+            {
+                "header": "Genitourinary",
+                "text": "not examined",
+                "src": "assets/nurs701/pv/genitourinary.png",
+                "alt": "Genitourinary of patient"
+            },
+            {
+                "header": "Musculoskeletal",
+                "text": "moves all extremities, strength 5/5",
+                "src": "assets/nurs701/pv/musculoskeletal.png",
+                "alt": "Musculoskeletal of patient"
+            },
+            {
+                "header": "Neurological",
+                "text": "CN II-XII intact",
+                "src": "assets/nurs701/pv/neurological.png",
+                "alt": "Neurology of patient"
+            },
+            {
+                "header": "Laboratory/Diagnostic Tests",
+                "text": "none",
+                "src": "assets/nurs701/pv/lab_diagnostic-tests.png",
+                "alt": "Lab diagnostic test"
+            }
+        ]
+    }
+}

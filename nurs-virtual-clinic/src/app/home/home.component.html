@@ -1,0 +1,183 @@
+<section class="main">
+
+  <img 
+    [src]="data?.background?.src" 
+    [alt]="data?.background?.alt" 
+    *ngIf="data?.background">
+
+  <img 
+    class="overlay" 
+    [src]="data?.background?.overlay?.src" 
+    [alt]="data?.background?.overlay?.alt" 
+    *ngIf="data?.background?.overlay?.active">
+
+  <aside class="primary-menu">
+    <ul class="button-group">
+      <li>
+        <button (click)="closeAllMenusAndModals()">
+          <i class="fas fa-clinic-medical"></i>
+          <span>Home</span>
+        </button>
+      </li>
+      <li>
+        <button (click)="openChartModal()">
+          <i class="fas fa-clipboard"></i>
+          <span>Chart</span>
+        </button>
+      </li>
+      <li *ngIf="data.interaction">
+        <button (click)="openSecondaryMenu('interaction')">
+          <i class="fas fa-comments"></i>
+          <span>Interaction</span>
+        </button>
+      </li>
+      <li *ngIf="data.history">
+        <button (click)="openSecondaryMenu('history')">
+          <i class="fas fa-comments"></i>
+          <span>History</span>
+        </button>
+      </li>
+      <li *ngIf="data.reviewOfSystems">
+        <button (click)="openSecondaryMenu('review-of-systems')">
+          <i class="fas fa-laptop-medical"></i>
+          <span>Review of Systems</span>
+        </button>
+      </li>
+      <li *ngIf="data.oldcarts">
+        <button (click)="openSecondaryMenu('oldcarts')">
+          <i class="fas fa-clipboard-check"></i>
+          <span>OLDCARTS</span>
+        </button>
+      </li>
+      <li *ngIf="data.physicalExamination">
+        <button (click)="openSecondaryMenu('physical-exam')">
+          <i class="fas fa-stethoscope"></i>
+          <span>Physical Exam</span>
+        </button>
+      </li>
+      <!-- <li>
+        <button (click)="openModal('conclude')">
+            <i class="fas fa-marker"></i>
+          <span>Conclude Visit</span></button>
+      </li> -->
+    </ul>
+  </aside>
+
+  <aside class="secondary-menu" [ngClass]="{'active': secondaryMenu.active}">
+
+    <section class="questions" *ngIf="secondaryMenu.id === 'history'">
+
+      <h3>History</h3>
+
+      <app-option-feedback #feedback (feedbackEvent)="receiveFeedbackEvent($event)" [data]="data?.history?.items"></app-option-feedback>
+  
+    </section>
+
+    <section class="questions" *ngIf="secondaryMenu.id === 'review-of-systems'">
+
+      <h3>Review of Systems</h3>
+
+      <app-option-feedback #feedback (feedbackEvent)="receiveFeedbackEvent($event)" [data]="data?.reviewOfSystems?.items"></app-option-feedback>
+
+    </section>
+
+    <section class="questions" *ngIf="secondaryMenu.id === 'oldcarts'">
+
+      <h3>OLDCARTS</h3>
+
+      <app-option-feedback #feedback (feedbackEvent)="receiveFeedbackEvent($event)" [data]="data?.oldcarts?.items"></app-option-feedback>
+
+    </section>
+
+    <section class="questions" *ngIf="secondaryMenu.id === 'physical-exam'">
+
+      <h3>Physical Examination</h3>
+
+      <app-option-feedback #feedback (feedbackEvent)="receiveFeedbackEvent($event)" [data]="data?.physicalExamination?.items"></app-option-feedback>
+
+    </section>
+
+    <!-- <section class="questions" *ngIf="secondaryMenu.id === 'interaction'">
+
+        <h3>Interaction</h3>
+        
+        <ng-container *ngFor="let item of data?.interaction?.items; let i = index;">
+
+          <ul class="animated fadeIn" *ngIf="!interactionFeedback.active">
+            <li *ngIf="checkOneByOne(i)">
+              <p>{{item.text}}</p>
+              <ul>
+                <li *ngFor="let choice of item.choices" class="choice">
+                  <button (click)="feedback(choice)" *ngIf="!choice.src">{{choice.text}}</button>
+                </li>
+              </ul>
+            </li>
+          </ul>
+
+          <div class="animated fadeIn" *ngIf="interactionFeedback.active && checkOneByOne(i)">
+    
+            <p>
+              {{interactionFeedback.choice.feedback.text}}
+            </p>
+
+            <p>
+              <button class="button is-primary" (click)="nextQuestion()" *ngIf="interactionFeedback.choice.correct">Proceed</button>
+            </p>
+
+            <p>
+              <button class="button is-primary" (click)="interactionFeedback.active = false">Back</button>
+            </p>
+      
+          </div>
+          
+        </ng-container>
+
+    </section> -->
+  
+  </aside>
+
+  <section class="main-panel">
+
+    <section>
+
+      <div class="patient-video" [ngClass]="{'active': modal.video}">
+
+        <app-youtube #youtube *ngIf="ready"></app-youtube>
+
+      </div>
+      
+    </section>
+
+    <div id="open-modal" class="modal-window chart" [ngClass]="{'active': modal.chart}">
+    
+      <div>
+        <h2>Patient Chart</h2>
+        <p>
+          {{data?.chart?.patient.name}}, 
+          {{data?.chart?.patient.age}}, 
+          {{data?.chart?.patient.sex}}
+        </p>
+        <h3>
+          Vital Signs
+        </h3>
+        <p class="vital-signs">
+          <span *ngFor="let item of data?.chart?.objectiveData">{{item.heading}}: {{item.text}}</span>
+        </p>
+        <ng-container *ngFor="let item of data?.chart?.qualitative">
+          <h3>{{item.heading}}</h3>
+          <p>
+            {{item.text}}
+          </p>
+        </ng-container>
+        <button class="button is-primary" (click)="closeAllModals()">Close</button>
+      </div>
+    
+    </div>
+
+  </section>
+
+</section>
+
+<aside class="secondary-menu physical-exam-status">
+
+</aside>

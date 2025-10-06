@@ -1,0 +1,68 @@
+{
+    "id": 3,
+    "background": {
+        "src": "assets/nurs701/pv/room_test_render2.jpeg",
+        "alt": "35 year old male patient laying in hospital bed"
+    },
+    "chart": {   
+        "patient": {
+            "name": "Mr. Gomez",
+            "age": 35,
+            "sex": "Male"
+        },
+        "objectiveData": [
+            {
+                "heading": "Temp",
+                "text": "98.6 F"
+            },
+            {
+                "heading": "Pulse",
+                "text": 88
+            },
+            {
+                "heading": "O2 Sat",
+                "text": "94%"
+            },
+            {
+                "heading": "Blood Pressure",
+                "text": "120/70"
+            },
+            {
+                "heading": "Respiration",
+                "text": 18
+            }
+        ],
+        "qualitative": [
+            {
+                "heading": "Background",
+                "text": "Mr. Gomez, 35 year old male, is being discharges this morning. He is very muscular lifts weights. He was admitted two days ago for an emergency appendectomy."
+            },
+            {
+                "heading": "Situation",
+                "text": "Mr. Gomez is healing well. The clinical nursing instructor has told the student to do a head to toe physical assessment (no excuses) so he can be discharged on time.  At times the patient is moody and difficulty."
+            }
+        ]
+    },
+    "interaction": {
+        "oneByOne": true,
+        "index": 0,
+        "items": [
+            {
+                "id": 0,
+                "text": "The clinical nursing instructor has told the student to do a head to toe physical assessment (no excuses) so he can be discharged on time. At times the patient is moody and difficulty.",
+                "choices": [
+                    {
+                        "text": "Student: \"Hi, I am a student nurse and I will be doing your assessment this morning.\" Mr. Gomez: \"Not now,\" in irritable tone. Student: \"I must do it now.\" Mr. Gomez: \"No you don't.\" Student: \"My instructor will be angry with me.\" Mr. Gomez: \"Not my problem.\" Student: \"Why are you so difficult this morning?\" Mr. Gomez: \"Please leave my room.\""
+                    },
+                    {
+                        "text": "Student: \"Hi, I am a student nurse. How are you doing this morning?\" Mr. Gomez: \"I really do not feel well, I didn't sleep.\" Student: \"Too bad, I need to do your assessment.\" Mr. Gomez: \"Not now. Maybe later.\" Student: \"It has to be done before you can be discharged.\" Mr. Gomez: \"I don't care.\" Student: \" Mr Gomez, you need to do what we ask of you.\" Mr. Gomez: \"No I don't.\""
+                    },
+                    {
+                        "text": "Student: \"Hi I am a student nurse. How are you doing this morning?\" Mr. Gomez:  \"I really do not feel well, I didn't sleep.\" Student: \"Can you tell me more about what is going on?\" Mr. Gomez:  \" I will not be able to work.\" Student: \"Is it bills or losing your job?\" Mr. Gomez:  \"Just bills, I don't get sick leave.\" Student: \"Do you have someone who can help?\" Mr. Gomez: \"My sister would, but I hate to ask.\"  Student: \"You would help her, right?\" Mr. Gomez: \"Yes, I have. Thanks, I will call her.\" Student: \"I would like to do your assessment now.\" Mr. Gomez: \"Sure.\"",
+                        "correct": true
+                    }
+                ]
+            }
+        ]
+    }
+}

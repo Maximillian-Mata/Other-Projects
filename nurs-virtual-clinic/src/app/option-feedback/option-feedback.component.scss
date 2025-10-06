@@ -1,0 +1,29 @@
+$app-link-color: #80cbc4;
+$app-link-color-hover: #4f9a94;
+
+ul {
+    margin-left: 0;
+    padding: 0;
+    list-style-type: none;
+
+    li {
+        margin-bottom: .25rem;
+
+        button {
+            background: none;
+            border: 0;
+            padding: 0;
+            color: $app-link-color;
+            font-size: .875rem;
+            text-align: left;
+            line-height: 1.5;
+            margin-left: 1.5em;
+            text-indent:-1.5em;
+
+            &:hover {
+                color: $app-link-color-hover;
+            }
+        }
+
+    }
+}

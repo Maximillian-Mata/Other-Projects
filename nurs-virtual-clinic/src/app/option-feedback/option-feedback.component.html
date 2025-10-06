@@ -1,0 +1,23 @@
+<ul class="animated fadeIn" *ngIf="!feedback.active">
+
+  <li class="choice" *ngFor="let item of items">
+
+    <button (click)="openFeedback(item)" (mouseover)="addHighlight(item)" (mouseleave)="removeHighlight()">{{item.header}}</button>
+    
+  </li>
+
+</ul>
+
+<div class="patient-examination animated fadeIn" *ngIf="feedback.active">
+
+  <h2>{{feedback.item.header}}</h2>
+
+  <p>
+    {{feedback.item.text}}
+  </p>
+
+  <p>
+    <button class="button is-primary" (click)="closeFeedback()">Back</button>
+  </p>
+
+</div>

@@ -1,0 +1,317 @@
+{
+    "id": 1,
+    "background": {
+        "src": "assets/nurs701/rc/701RCExampleRender.jpg",
+        "alt": "66 year old caucasion female patient sitting in clinic room",
+        "overlay": {}
+    },
+    "chart": {   
+        "patient": {
+            "name": "RC",
+            "age": 66,
+            "sex": "Female"
+        },
+        "objectiveData": [
+            {
+                "heading": "Weight",
+                "text": "140"
+            },
+            {
+                "heading": "Height",
+                "text": "5'4\""
+            },
+            {
+                "heading": "BMI",
+                "text": 24.0
+            },
+            {
+                "heading": "Temp",
+                "text": "98.6 F"
+            },
+            {
+                "heading": "Pulse",
+                "text": 72
+            },
+            {
+                "heading": "SaO2",
+                "text": "95% RA"
+            },
+            {
+                "heading": "Blood Pressure",
+                "text": "142/92 (supine); 138/90 (sitting); 138/92 (standing) L or R"
+            },
+            {
+                "heading": "Respiration",
+                "text": 18
+            },
+            {
+                "heading": "Waist Circumference",
+                "text": "31 Inches"
+            }
+        ],
+        "qualitative": [
+            {
+                "heading": "Chief Complaint (CC)",
+                "text": "\"I have pain in my right hip.\""
+            },
+            {
+                "heading": "History of Present Illness (HPI)",
+                "text": "R.C. is a 66-year-old Caucasian female presenting to the clinic for above reason noted. The hip pain has been going on for 3 weeks since falling at home. It has not gotten better or worse. This is the first time she is seeking treatment."
+            },
+            {
+                "heading": "Medications",
+                "text": "Lisinopril 10mg daily and Atorvastatin 10mg daily."
+            },
+            {
+                "heading": "Allergies",
+                "text": "Penicillin (Hives)."
+            },
+            {
+                "heading": "Past Medical History (PMI)",
+                "text": "Hypertension, Hyperlipidemia, and Osteoarthritis. Surgeries: Total hysterectomy (negative cancer)."
+            },
+            {
+                "heading": "Family History (FH)",
+                "text": "Father – Myocardial infarction (deceased age 60); Mother – Hypertension, Hyperlipidemia (alive age 88); No siblings."
+            },
+            {
+                "heading": "Social History (SH)",
+                "text": "Married. Occupation – Cashier at Smith's. Smokes ½ PPD x 40 years; ETOH (alcohol) 2-3 glasses red wine daily; Denies illicit drug use."
+            },
+            {
+                "heading": "Last Menstrual Period (LMP)",
+                "text": "N/A"
+            }
+        ]
+    },
+    "history": {
+        "items": [
+            {
+                "header": "Are you able to walk straight?",
+                "text": "Yes."
+            },
+            {
+                "header": "Are you able to bear weight on both legs? Which legs hurt more when you walk?",
+                "text": "I am able to bear weight on both legs but my right leg, especially in the hip, hurts when I walk."
+            },
+            {
+                "header": "Are you able to raise your left hip? What about your right hip?",
+                "text": "I can raise both hips."
+            },
+            {
+                "header": "Did you notice the shortening of any one leg?",
+                "text": "No."
+            },
+            {
+                "header": "Did you notice any external rotation of your leg/hip?",
+                "text": "No."
+            },
+            {
+                "header": "Do you have any redness or swelling to the leg/hip?",
+                "text": "No, but my right hip is brusied"
+            },
+            {
+                "header": "Did you notice any bulge in your inguinal area?",
+                "text": "No."
+            },
+            {
+                "header": "Did you notice any lymph nodes in your groin area?",
+                "text": "No."
+            },
+            {
+                "header": "Do you feel any pain in your groin area?",
+                "text": "No."
+            },
+            {
+                "header": "Do you have any pain in your back or down your leg (sciatica)?",
+                "text": "No."
+            },
+            {
+                "header": "Are you able to flex your hips (bend your knees)?",
+                "text": "Yes."
+            },
+            {
+                "header": "Are you able to extend your hips (lie face down then bend your knee and lift it up)?",
+                "text": "Yes."
+            },
+            {
+                "header": "Are you able to abduct your hips (lying flat, moving your leg away from midline)?",
+                "text": "Yes."
+            },
+            {
+                "header": "Are you able to adduct your hips (lying flat, bend your knee and move your leg toward midline)?",
+                "text": "Yes."
+            },
+            {
+                "header": "Are you able to rotate each leg internally (lying flat, bend your knee and turn your leg and foot away from midline)?",
+                "text": "Yes."
+            },
+            {
+                "header": "Do you have any weakness in any of your extremities?",
+                "text": "No."
+            },
+            {
+                "header": "Any changes in your activities?",
+                "text": "I am not able to wear my high-heel shoes anymore. I feel wobbly."
+            },
+            {
+                "header": "How is your general state of health?",
+                "text": "For the most part I feel well."
+            },
+            {
+                "header": "Do you have any history of medical conditions such as diabetes, high blood pressure, high cholesterol, or cancer?",
+                "text": "Yes. I have high blood pressure, high cholesterol, and arthritis."
+            },
+            {
+                "header": "Did you have any heart problems or a history of cardiovascular disease?",
+                "text": "Denies rashes, pruritus, or hives."
+            },
+            {
+                "header": "Did you have any breathing or respiratory problems?",
+                "text": "No."
+            },
+            {
+                "header": "Did you have any stomach or gastric problems in the past?",
+                "text": "No."
+            },
+            {
+                "header": "Did you have any surgeries in the past? Any hospitalizations?",
+                "text": "Yes. I had a total hysterectomy with no cancer noted."
+            },
+            {
+                "header": "Do you have any history of lupus, psoriasis, Lyme disease, gonococcal infection, rubella, or rheumatic fever?",
+                "text": "No."
+            },
+            {
+                "header": "Are your immunizations up to date?",
+                "text": "I don't know."
+            },
+            {
+                "header": "Is there any family history of diabetes, high blood pressure, high cholesterol, cardiovascular disease, or cancer?",
+                "text": "Yes. My father died of a heart attack at the age of 60. My mother has high blood pressure and high cholesterol. She is still alive and is 88 years old. I have no brothers or sisters."
+            },
+            {
+                "header": "Do you currently take any medications including over the counter and herbal supplements?",
+                "text": "Yes. I take Lisinopril 10mg daily and Atorvastatin 10mg daily. I am also taking over the counter Advil for the hip pain which helps somewhat."
+            },
+            {
+                "header": "Do you have any trauma, injury, or fractures of your hip before?",
+                "text": "No."
+            },
+            {
+                "header": "Do you have any unsteady gait? Do you use any assistive devices?",
+                "text": "No."
+            },
+            {
+                "header": "Do you smoke, drink or use illicit drugs?",
+                "text": "I smoke ½ pack per day for about 40 years. I do drink 2-3 glasses red wine daily. I have never done illicit drugs before."
+            },
+            {
+                "header": "Do you have trouble falling asleep at night?",
+                "text": "No."
+            },
+            {
+                "header": "Are you sleeping more than usual, such as taking naps throughout the day?",
+                "text": "No."
+            },
+            {
+                "header": "Do you feel like your appetite has increased or decreased?",
+                "text": "No."
+            },
+            {
+                "header": "Who lives with you?",
+                "text": "My husband."
+            },
+            {
+                "header": "How well do you get along with your household members?",
+                "text": "Good."
+            }
+        ]
+    },
+    "reviewOfSystems": {
+        "items": [
+            {
+                "header": "General Appearance",
+                "text": "Denies fevers/chills, night sweats, malaise, fatigue, weight gain, or weight loss.",
+                "src": "assets/nurs701/rc/GeneralAppearance.png",
+                "alt": "General appearance of patient"
+            },
+            {
+                "header": "Skin/Integument",
+                "text": "Denies rashes, pruritus, or hives.",
+                "src": "assets/nurs701/rc/skin.png",
+                "alt": "Skin/integument of patient"
+            },
+            {
+                "header": "HEENT",
+                "text": "Denies visual disturbances, vertigo, hearing loss, or sore throat.",
+                "src": "assets/nurs701/rc/heent.png",
+                "alt": "Head, eyes, ears, nose, and throat of patient"
+            },
+            {
+                "header": "Neck",
+                "text": "Denies neck pain, enlarged lymph nodes, or dysphagia.",
+                "src": "assets/nurs701/rc/neck.png",
+                "alt": "Neck of patient"
+            },
+            {
+                "header": "Extremities",
+                "text": "Denies weakness, intermittent claudication, blood clots, or varicose veins.",
+                "src": "assets/nurs701/rc/extremities.png",
+                "alt": "Extremities of patient"
+            },
+            {
+                "header": "Cardiovascular",
+                "text": "Denies chest pain, palpitations, or edema.",
+                "src": "assets/nurs701/rc/cardiovascular.png",
+                "alt": "Cardiovascular system of patient"
+            },
+            {
+                "header": "Respiratory",
+                "text": "Denies cough, shortness of breath, or wheezing.",
+                "src": "assets/nurs701/rc/respiratory.png",
+                "alt": "Respiratory system of patient"
+            },
+            {
+                "header": "Gastrointestinal",
+                "text": "Denies abdominal pain, constipation, diarrhea, nausea, or vomiting.",
+                "src": "assets/nurs701/rc/gastrointestinal.png",
+                "alt": "Gastrointestinal system of patient"
+            },
+            {
+                "header": "Genitourinary",
+                "text": "Denies dysuria, hematuria, or urinary incontinence.",
+                "src": "assets/nurs701/rc/genitourinary.png",
+                "alt": "Genitourinary of patient"
+            },
+            {
+                "header": "Musculoskeletal",
+                "text": "See HPI. Denies low back pain, joint pain, joint swelling, muscle cramps, or muscle weakness.",
+                "src": "assets/nurs701/rc/musculoskeletal.png",
+                "alt": "Musculoskeletal of patient"
+            },
+            {
+                "header": "Neurological",
+                "text": "+ syncope. Denies dizziness, impaired speech, headaches, confusion, paresthesias, numbness, tremors, seizures, or stroke.",
+                "src": "assets/nurs701/rc/neurological.png",
+                "alt": "Neurology of patient"
+            },
+            {
+                "header": "Psychiatric",
+                "text": "Denies anxiety, depression, or insomnia.",
+                "src": "assets/nurs701/rc/psych.png",
+                "alt": "Psych of patient"
+            },
+            {
+                "header": "Breast",
+                "text": "Deferred.",
+                "src": "assets/nurs701/rc/breast.png",
+                "alt": "Breast of patient"
+            },
+            {
+                "header": "Other",
+                "text": "Denies easy bruising or bleeding."
+            }
+        ]
+    }
+}
